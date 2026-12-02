@@ -58,7 +58,9 @@
 
 .header__subtitle {
   font-family: 'IBM Plex Mono', sans-serif;
-  font-size: ;
+  color: var(--text-color);
+  font-weight: 700;
+  font-size: 18px;
   grid-row: 4;
 }
 
@@ -71,7 +73,6 @@
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 400;
   font-size: 18px;
-  grid-row: 1;
   z-index: 1;
 }
 
