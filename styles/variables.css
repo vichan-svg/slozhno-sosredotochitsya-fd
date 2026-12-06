@@ -9,5 +9,12 @@
   --color-title: #DB00FF;
   --accent-color: #FF0070;
   --text-color: #000028;
-  --main-font-family: 'IBM Plex Mono';
+  --decorate-color: #FF0070;
+  --title-main-color: #FF0070;
+  --text-main-color:#F1B2CE;
+  --main-font-family: 'IBM Plex Mono', sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+  --font-size: 1.125rem;
+  --hover-border-button: rgb(255, 0, 112, 0.4);
 }
