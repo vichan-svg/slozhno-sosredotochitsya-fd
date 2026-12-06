@@ -7,8 +7,6 @@
   background-attachment: fixed;
   background-color: var(--bg-color);
   padding: clamp(10px, 1vw, 20px);
-  font-family: 'IBM Plex Mono', sans-serif;
-  font-size: 18px;
   /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
 }
 
@@ -34,7 +32,7 @@
 .header::after {
   content: '';
   position: absolute;
-  bottom: 0;
+  bottom: 21px;
   left: 0;
   width: 25px;   
   height: 25px;  
@@ -91,7 +89,7 @@
   justify-self: end;
   position: absolute;
   inset: 0px 29px 0 0;
-  font-family: 'IBM Plex Mono', sans-serif;
+  font-family: var(--main-font-family);
   font-weight: 400;
   font-size: 18px;
   z-index: 1;
@@ -128,7 +126,17 @@
   color: var(--accent-color);
 }
 
+.card__subtitle,
+.card__subtitle--emphasized {
+  color: var(--text-color);
+}
+
+.card__text {
+  font-weight: 400;
+}
+
 .content {
+  display: grid;
   max-width: 375px;
   margin: 0 auto;
   padding: 28px 0px;
@@ -136,15 +144,56 @@
 
 .content-card {
   display: grid;
-  gap: 16px;
+  gap: 17px;
   margin-bottom: 50px;
 }
 
+.card__image {
+  max-width: 100%;      
+  height: auto;         
+  display: block;       
+} 
+
+.content-image {
+  display: grid;
+  gap: 10px;
+}
+
 .footer {
+  display: grid;
+  height: 100vh;
+  min-height: 668px;
+  position: relative;
+}
+
+.footer__title {
   font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
   font-weight: 700;
   line-height: 83%;
   color: var(--color-title, #DB00FF);
   text-shadow: 4px 4px 0 var(--accent-color, #FF0070);
   margin: 0 auto;
+  grid-area: 2;
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 16px;
+  right: 0;
+  width: 25px;   
+  height: 25px;  
+  border-top: 2px solid var(--accent-color); 
+  border-right: 2px solid var(--accent-color);
+}
+
+.footer::after {
+  content: '';
+  position: absolute;
+  bottom: 5px;
+  left: 0;
+  width: 25px;   
+  height: 25px;  
+  border-left: 2px solid var(--accent-color); 
+  border-bottom: 2px solid var(--accent-color);
 }
