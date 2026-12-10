@@ -20,9 +20,10 @@
   */
 }
 
-.decorate-rec {
+.theme-light .decorate-rec {
   display: none;
 }
+
 
 @media (prefers-color-scheme: light) {
   :root {
@@ -34,5 +35,10 @@
   --decorate-color: #353430;
   --title-main-color: #353430;
   --text-main-color: #353430;
+  --hover-border-button: rgb(53, 52, 48, 0.4);
+  }
+
+  .decorate-rec {
+    display: none;
   }
 }
