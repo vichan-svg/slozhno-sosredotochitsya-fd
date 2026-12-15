@@ -241,7 +241,7 @@
   border-bottom: 2px solid var(--decorate-color);
 }
 
-@media (min-width: 768px) {
+@media (min-width: 768px) and (max-width: 1023px) {
   .header::before {
     top: 10px;
     right: 10px;
@@ -348,4 +348,135 @@
     grid-area: 4 / 3 / 5 / 7;
   }
   
+}
+
+@media (min-width: 1024px) {
+  .header::before {
+    top: 0.625rem;
+    right: 0.625rem;
+  }
+
+  .header::after {
+    bottom: 1.9375rem;
+    left: 0.625rem;
+  }
+
+  .decorate-rec {
+    inset: 0.625rem 2.4375rem 0 0;
+  }
+  .header {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+  }
+  
+  .header__title {
+    grid-column: span 2;
+    align-self: center;
+    padding-bottom: 11vh;
+    font-size: 10rem;
+  }
+  
+  .header__subtitle {
+    grid-column: 2 / -1;
+    margin-bottom: 9rem;
+    margin-right: 0.6rem;
+  }
+
+  .header__theme-menu {
+    grid-column: span 2;
+    justify-self: center;
+    margin: 1vh 0;
+  }
+
+  .header__theme-menu-list {
+    flex-direction: row;
+  }
+  
+  .card-intro,
+  .card-examples {
+    grid-template-columns: 20rem 1fr;
+    gap: 14px;
+    padding: 15px 10px 1px 10px;
+  }
+
+  .card-examples {
+    padding-top: 22px;
+  }
+
+  .grid--examples .card__subtitle {
+    margin-bottom: 10px;
+  }
+
+
+  .card-main {
+    padding: 25px 10px 0px 11px;
+  }
+
+  .topic {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .grid--main {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 21px;
+  }
+
+  .card-main .card__title {
+    max-width: 22rem;
+  }
+
+  .grid--image {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 16px;
+  }
+
+  .card-image {
+    padding: 26px 6px 1px 7px;
+  }
+
+  .card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  }
+
+  .card__image:nth-child(1) {
+    grid-area: 1 / 1 / 2 / 5;
+  }
+
+  .card__image:nth-child(3) {
+    grid-area: 5 / 1 / 2 / 3;
+  }
+
+  .card__image:nth-child(4) {
+    grid-area: 2 / 3 / 4 / 5;
+  }
+
+  .card__image:nth-child(2) {
+    grid-area: 1 / 5 / 4 / 7;
+  }
+
+  .card__image:nth-child(5) {
+    grid-area: 4 / 3 / 5 / 7;
+  }
+
+  .footer::before {
+    top: 40px;
+    right: 10px;
+  }
+
+  .footer::after {
+    bottom: 0;
+    left: 10px;
+  }
+
+  .footer__title {
+    font-size: 156px;
+    padding: 42px 1px 1px 1px;
+  }
+
 }
