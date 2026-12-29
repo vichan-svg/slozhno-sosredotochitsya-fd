@@ -16,5 +16,5 @@
   --font-weight-regular: 400;
   --font-weight-bold: 700;
   --font-size: 1.125rem;
-  --hover-border-button: rgb(255, 0, 112, 0.4);
+  --hover-border-button: rgba(255, 0, 112, 0.4);
 }
