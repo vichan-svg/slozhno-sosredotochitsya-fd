@@ -69,7 +69,7 @@
 
 .header__theme-menu-button {
   background-color: transparent;
-  padding: 4px 13px;
+  padding: 5px 13px 4px;
   border: 1px solid transparent;
 }
 
@@ -178,7 +178,7 @@
 .card {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 20px;
+  gap: 23px;
   margin-bottom: 32px;
 }
 
@@ -190,7 +190,7 @@
 
 .topic {
   display: grid;
-  gap: 12px;
+  gap: 10px;
 }
 
 .grid--examples h3 {
@@ -203,6 +203,11 @@
   display: grid;
   gap: 10px;
   margin-bottom: 7px;
+}
+
+.grid--examples {
+  gap: 11px;
+  margin-bottom: 5px;
 }
 
 .card__image {
@@ -221,6 +226,7 @@
   height: 100vh;
   min-height: 668px;
   position: relative;
+  padding-top: 15px;
 }
 
 .footer__title {
@@ -236,7 +242,7 @@
 .footer::before {
   content: '';
   position: absolute;
-  top: 16px;
+  top: 17px;
   right: 0;
   width: 25px;
   height: 25px;
@@ -247,7 +253,7 @@
 .footer::after {
   content: '';
   position: absolute;
-  bottom: 5px;
+  bottom: 3px;
   left: 0;
   width: 25px;
   height: 25px;
@@ -386,12 +392,13 @@
   .header {
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 1fr 1fr;
+    margin-bottom: 35px;
   }
   
   .header__title {
     grid-column: span 2;
     align-self: center;
-    padding-bottom: 11vh;
+    padding-bottom: 10vh;
     font-size: 9.8125rem;
   }
   
@@ -414,6 +421,10 @@
   .content,
   .footer {
     padding: clamp(10px, 1vw, 20px);
+  }
+
+  .card {
+    margin-bottom: 39px;
   }
   
   .card-intro,
@@ -454,11 +465,12 @@
   .grid--image {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
-    gap: 16px;
+    gap: 20px;
   }
 
   .card-image {
-    padding: 26px 6px 1px 7px;
+    padding: 20px 10px 3px 10px;
+    gap: 20px;
   }
 
   .card__image {
