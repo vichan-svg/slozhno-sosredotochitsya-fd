@@ -17,4 +17,5 @@
   --font-weight-bold: 700;
   --font-size: 1.125rem;
   --hover-border-button: rgba(255, 0, 112, 0.4);
+  --rec-display: block;
 }

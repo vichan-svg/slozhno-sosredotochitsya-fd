@@ -14,14 +14,11 @@
   --title-main-color: #353430;
   --text-main-color: #353430;
   --hover-border-button: rgb(53, 52, 48, 0.4);
+  --rec-display: none;
   /* сохраните этот селектор в приведённом виде.
     Так стили написанные ниже будут иметь больший вес,
     чем стили в медиазапросе предпочтений пользователя
   */
-}
-
-.theme-light .decorate-rec {
-  display: none;
 }
 
 
@@ -36,9 +33,6 @@
   --title-main-color: #353430;
   --text-main-color: #353430;
   --hover-border-button: rgb(53, 52, 48, 0.4);
-  }
-
-  .decorate-rec {
-    display: none;
+  --rec-display: none;
   }
 }

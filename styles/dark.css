@@ -14,6 +14,7 @@
   --title-main-color: #FF0070;
   --text-main-color:#F1B2CE;
   --hover-border-button: rgba(255, 0, 112, 0.4);
+  --rec-display: block;
   /* сохраните этот селектор в приведённом виде.
     Так стили написанные ниже будут иметь больший вес,
     чем стили в медиазапросе предпочтений пользователя
@@ -30,5 +31,6 @@
   --decorate-color: #FF0070;
   --title-main-color: #FF0070;
   --text-main-color:#F1B2CE;
+  --rec-display: block;
   }
 }
