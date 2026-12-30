@@ -265,56 +265,65 @@
 }
 
 @media (min-width: 768px) and (max-width: 1023px) {
-  .header::before {
-    top: 10px;
-    right: 10px;
+  .page {
+    padding: 0;
+  }
+
+  .decorated-zone::before {
+    top: 20px;
+    right: 20px;
   }
 
   .decorate-rec {
-    inset: 12px 39px 0 0;
+    inset: 20px 49px 0 0;
   }
 
-  .header::after {
-    bottom: 30px;
-    left: 10px;
+  .decorated-zone::after {
+    bottom: 20px;
+    left: 20px;
   }
 
   .header {
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 1fr 1fr;
-    margin-bottom: 47px;
+    margin-bottom: 3.75rem;
   }
 
   .header__title {
     grid-column: span 2;
     align-self: center;
-    padding-bottom: 58px;
+    padding-bottom: 3.75rem;
   }
 
   .header__theme-menu {
     grid-column: 2;
-    padding: 7rem 10px 0px 0px;
+    padding: 7.875rem 20px 0px 0px;
   }
 
   .header__subtitle {
     grid-column: 2 / -1;
-    margin-bottom: 12rem;
-    margin-right: 1rem;
+    margin-bottom: 11.5rem;
+    margin-right: 1.25rem;
   }
 
-  .card-intro,
-  .card-examples {
+  .card-intro {
     grid-template-columns: 14rem 1fr;
-    gap: 34px;
-    padding: 0 10px 27px 10px;
+    gap: 32px;
+    padding: 0 20px 28px 20px;
   }
 
   .card-examples {
-    gap: 30px;
+    grid-template-columns:16rem 1fr;
+    gap: 0px;
+    padding: 0px 20px 35px 20px;
   }
 
   .card-main {
-    padding: 0px 10px 20px 10px;
+    padding: 0px 20px 29px 20px;
+  }
+
+  .topic {
+    gap: 4px;
   }
 
   .card-main .card__title {
@@ -336,6 +345,14 @@
 
   .grid--main {
     gap: 4px;
+  }
+
+  .grid--examples {
+    gap: 16px;
+  }
+
+  .card-image {
+    padding: 0px 20px 23px 20px;
   }
 
   .grid--image {
@@ -362,6 +379,14 @@
 
   .card__image:nth-child(5) {
     grid-area: 4 / 3 / 5 / 7;
+  }
+  .footer::before {
+    top: 25px;
+    right: 20px;
+  }
+  .footer::after {
+    bottom: 15px;
+    left: 21px;
   }
 }
 
