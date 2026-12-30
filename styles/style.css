@@ -18,7 +18,7 @@
   display: grid;
   grid-template-rows: auto 1fr auto;
   position: relative;
-  margin-bottom: 30px;
+  margin-bottom: 28px;
 }
 
 .decorated-zone::before {
@@ -46,7 +46,7 @@
 .header__title {
   font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
   font-weight: var(--font-weight-bold);
-  line-height: 86%;
+  line-height: 83%;
   color: var(--color-title);
   text-shadow: 4px 4px 0 var(--accent-color);
   grid-row: 2;
